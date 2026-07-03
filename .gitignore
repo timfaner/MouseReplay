@@ -1,0 +1,25 @@
+.DS_Store
+.build/
+dist/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Local app/runtime output
+*.app/
+*.dSYM/
+*.log
+*.ips
+*.crash
+
+# Local scratch and generated test output
+work/
+tmp/
+*.tmp
+
+# SwiftPM and editor noise
+.swiftpm/
+.vscode/
+.idea/
